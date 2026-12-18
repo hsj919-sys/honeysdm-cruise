@@ -1,5 +1,5 @@
 /* ==========================================================
-   지중해 크루즈 허니스드메 — 랜딩페이지
+   지중해 크루즈 허니문+웨딩촬영 — 랜딩페이지
    모바일 우선(Mobile first) · 네이비 / 블루 / 화이트 / 아이보리
    ========================================================== */
 
@@ -331,6 +331,14 @@ small { font-size: .8125rem; }
 .status-list dt { font-size: .875rem; font-weight: 700; color: var(--gold); padding-top: 2px; }
 .status-list dd { font-size: .9375rem; line-height: 1.9; }
 .status-list .chip { margin-left: 4px; }
+.status-link {
+  display: inline-flex; align-items: center; gap: 6px;
+  color: #ffd9a0; font-weight: 700; text-decoration: none;
+  border-bottom: 1px solid rgba(255, 217, 160, .45);
+  transition: color .2s ease, border-color .2s ease;
+}
+.status-link:hover, .status-link:focus-visible { color: var(--white); border-bottom-color: var(--white); }
+.status-link i { font-size: .75rem; }
 
 /* ---------- 선내 시설 갤러리 ---------- */
 .facility-block { margin-top: 40px; }
@@ -522,6 +530,7 @@ small { font-size: .8125rem; }
 .trip-facts > div { display: grid; grid-template-columns: 72px 1fr; gap: 10px; font-size: .9375rem; line-height: 1.65; }
 .trip-facts dt { font-weight: 800; color: var(--blue); }
 .trip-facts dd { color: var(--ink); }
+.trip-facts a { color: var(--blue); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
 
 .itinerary { display: grid; gap: 16px; }
 .day-card {
@@ -644,8 +653,8 @@ small { font-size: .8125rem; }
   font-size: .9375rem; font-weight: 600;
 }
 .price-card__meta i { color: var(--blue); width: 18px; text-align: center; }
-.price-card__meta .is-excluded { background: var(--navy); color: var(--white); font-weight: 800; }
-.price-card__meta .is-excluded i { color: #ffd9a0; }
+.price-card__meta .is-included { background: var(--navy); color: var(--white); font-weight: 800; }
+.price-card__meta .is-included i { color: #ffd9a0; }
 
 .notice--price {
   margin-top: 16px; background: var(--white); color: var(--ink);
@@ -835,7 +844,7 @@ small { font-size: .8125rem; }
   .sec-lead { max-width: 40em; margin-left: auto; margin-right: auto; }
 
   .site-header__inner { height: 72px; }
-  .site-nav { display: flex; gap: 26px; font-size: .9375rem; font-weight: 600; }
+  .site-nav { display: flex; gap: 20px; font-size: .9375rem; font-weight: 600; }
   .site-nav a { text-decoration: none; color: var(--ink); padding: 6px 0; border-bottom: 2px solid transparent; }
   .site-nav a:hover { color: var(--blue); border-bottom-color: var(--blue); }
 
